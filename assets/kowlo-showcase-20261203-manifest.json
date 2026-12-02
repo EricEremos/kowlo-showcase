@@ -1,0 +1,46 @@
+{
+ "edition": "20261203 showcase",
+ "source_pictures": "KOWLO release 192 (origin/main e263a7fe, 18 Nov 2026) run locally with its eight synthetic sample photos; Hong Kong time pinned to 14:00 and 20:30",
+ "files": {
+  "kowlo-feature-1-20261203.png": {
+   "bytes": 428761,
+   "sha256": "3d46a9a6b0d9a108eb21fbd2b672653f782fbbd306d43588fc717a196b5fb8e9"
+  },
+  "kowlo-feature-2-20261203.png": {
+   "bytes": 347101,
+   "sha256": "cac0352fc345153408380d106e42df2c101920d744049e7cc2975592e004e133"
+  },
+  "kowlo-feature-3-20261203.png": {
+   "bytes": 446157,
+   "sha256": "472c1ecbd6c945a4eb382395e61400f042cfe49359e0e6b8753f28dcaf90e4f7"
+  },
+  "kowlo-film-20261203-9x16.mp4": {
+   "bytes": 4363825,
+   "sha256": "d0baa8e5bcede780ff5306ce72a4ec37bda35f285b8555037b08542feb653838"
+  },
+  "kowlo-film-20261203.mp4": {
+   "bytes": 4240091,
+   "sha256": "3e1cfa94acfb4cf5ed681cdad4cde7596b16df891d2e49072bc7aaf5c23b0c43"
+  },
+  "kowlo-hero-20261203.png": {
+   "bytes": 281235,
+   "sha256": "5a1847c059514649bdfef6e4bb5bc4058595d7e1e02bb12b9d66b96f8a8c9f61"
+  },
+  "kowlo-poster-20261203.png": {
+   "bytes": 451129,
+   "sha256": "93efc9d16fd66221a32a964934cc7f58b76a9d71ad72dd23602c608e84c113cd"
+  },
+  "kowlo-promo-20261114-poster.png": {
+   "bytes": 869220,
+   "sha256": "15bcd1296c977edf98478a0f2169f71629e2e87887440d2c8e0084836be7b46e"
+  },
+  "kowlo-showcase-20261203-manifest.json": {
+   "bytes": 1479,
+   "sha256": "9fa61ed40aa31ef20cb729302efc1ef22808718da83f7ff45225755584c22861"
+  },
+  "kowlo-teaser-20261203.gif": {
+   "bytes": 1489799,
+   "sha256": "393d6a2a725d7c301ecaf757e4c94e6de12aea28fa5caa4d3fd1060800a5c8be"
+  }
+ }
+}
