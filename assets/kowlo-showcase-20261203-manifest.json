@@ -15,12 +15,12 @@
    "sha256": "472c1ecbd6c945a4eb382395e61400f042cfe49359e0e6b8753f28dcaf90e4f7"
   },
   "kowlo-film-20261203-9x16.mp4": {
-   "bytes": 13063714,
-   "sha256": "32ca47817a5e93e058fc8c704c422daf283f77df0c08a603ccdc6aa007f7d6d5"
+   "bytes": 12841794,
+   "sha256": "b00af54bd9b4adac73c4a6e582ce660d0639e07591d18b5bea467f63de0595d9"
   },
   "kowlo-film-20261203.mp4": {
-   "bytes": 11726326,
-   "sha256": "827268e93bbd3e1d04847854d6e8411967fe26741608b7ad6ccdbf3322437874"
+   "bytes": 11352915,
+   "sha256": "6c5df04df77e78b15532a4c7314d7c84d8e839188dcf3baa7d3dc73346f3452a"
   },
   "kowlo-hero-20261203.png": {
    "bytes": 281235,
@@ -35,8 +35,8 @@
    "sha256": "9fa61ed40aa31ef20cb729302efc1ef22808718da83f7ff45225755584c22861"
   },
   "kowlo-teaser-20261203.gif": {
-   "bytes": 6253679,
-   "sha256": "1f78b70a8e4374d9f4b26ba2756eb29c3e7988b45d13eb269dbe7785e6ccb22b"
+   "bytes": 6204051,
+   "sha256": "abe2d83bad6dc8c715e0538229fae8adf9540cb8aea2a4e11a69c03199cb9fcd"
   }
  }
 }
